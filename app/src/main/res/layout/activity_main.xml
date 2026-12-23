@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#F5F6FC">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:text="SafiJogging 🏃"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#21182B"/>
+
+    <TextView
+        android:id="@+id/tvSuivi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="65dp"
+        android:text="Suivi désactivé"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#E91E63"/>
+
+    <TextView
+        android:id="@+id/tvPosition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:gravity="center"
+        android:text="Position inconnue"
+        android:textSize="17sp"
+        android:textColor="#191D3A"/>
+
+    <Button
+        android:id="@+id/btnStartTracking"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="55dp"
+        android:text="Activer le suivi"
+        android:textAllCaps="false"
+        android:textSize="17sp"
+        android:backgroundTint="#6355D9"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
