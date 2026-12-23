@@ -37,6 +37,8 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    implementation("pub.devrel:easypermissions:3.0.0")
+    implementation("com.google.android.gms:play-services-location:21.3.0")
     implementation(libs.easypermissions)
     implementation(libs.play.services.location)
     testImplementation(libs.junit)
